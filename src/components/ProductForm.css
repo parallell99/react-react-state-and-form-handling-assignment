@@ -1,0 +1,97 @@
+/* Wrapper to center the form on the page */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+/* General form styling */
+.post-form {
+  max-width: 600px; /* Increased form width */
+  width: 100%;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+.post-form h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Input container for label and input field */
+.input-container {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-container label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 1.1rem; /* Increased label font size */
+  color: #555;
+}
+
+/* Styling for input, textarea */
+.input-container input,
+.input-container textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #4a5568; /* Darker border for dark input */
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box; /* Important for padding and width */
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  background-color: #2d343e; /* Dark background */
+  color: #ffffff; /* White text */
+}
+
+/* Style for placeholder text */
+.input-container input::placeholder,
+.input-container textarea::placeholder {
+  color: #a0aec0; /* Lighter gray for placeholder */
+}
+
+.input-container input:focus,
+.input-container textarea:focus {
+  outline: none;
+  border-color: #8a3ffc; /* Vibrant purple for focus */
+  box-shadow: 0 0 0 2px rgba(138, 63, 252, 0.4); /* Matching purple shadow */
+}
+
+/* Error message styling */
+.error-message {
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+/* Form actions container for buttons */
+.form-actions {
+  text-align: right;
+  margin-top: 1.5rem;
+}
+
+.form-actions button {
+  background-color: #8a3ffc; /* Match focus color for consistency */
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.form-actions button:hover {
+  background-color: #6e26d1; /* Darker purple on hover */
+}
